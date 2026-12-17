@@ -22,7 +22,7 @@
   <!-- Quick Social & Portfolio Badges -->
   <p>
     <!-- REPLACE: Replace [YOUR_LINKEDIN_USERNAME] with your actual LinkedIn username handle or profile URL -->
-    <a href="https://linkedin.com/devangi-bej" target="_blank">
+    <a href="https://linkedin.com/devangi-bej-403094328" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
     </a>
     <!-- REPLACE: Replace [your.email@example.com] with your preferred contact email address -->
