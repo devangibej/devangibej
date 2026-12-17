@@ -22,11 +22,11 @@
   <!-- Quick Social & Portfolio Badges -->
   <p>
     <!-- REPLACE: Replace [YOUR_LINKEDIN_USERNAME] with your actual LinkedIn username handle or profile URL -->
-    <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+    <a href="https://linkedin.com/devangi-bej" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
     </a>
     <!-- REPLACE: Replace [your.email@example.com] with your preferred contact email address -->
-    <a href="mailto:your.email@example.com">
+    <a href="mailto:devangibej@gmail.com">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge" />
     </a>
     <a href="https://github.com/devangibej">
