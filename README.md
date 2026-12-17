@@ -26,9 +26,9 @@
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
     </a>
     <!-- REPLACE: Replace [your.email@example.com] with your preferred contact email address -->
-    <a href="mailto:devangibej@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge" />
-    </a>
+   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=devangibej@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
     <a href="https://github.com/devangibej">
       <img src="https://img.shields.io/badge/GitHub-devangibej-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile Badge" />
     </a>
@@ -188,14 +188,14 @@
   </p>
 
   <!-- REPLACE: Replace [YOUR_LINKEDIN_USERNAME] with your LinkedIn username -->
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/devangi-bej/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   &nbsp;
   <!-- REPLACE: Replace [your.email@example.com] with your actual email address -->
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an Email" />
-  </a>
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=devangibej@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
   &nbsp;
   <a href="https://github.com/devangibej" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
